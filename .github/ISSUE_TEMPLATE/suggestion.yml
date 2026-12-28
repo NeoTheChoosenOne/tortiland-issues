@@ -1,0 +1,14 @@
+name: 💡 Suggestion / Sugerencia
+description: Ideas for new tortillas, features or changes / Ideas de tortillas, funciones o cambios
+labels: ["suggestion"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea / Tu idea
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would it be good? / ¿Por qué estaría bien?

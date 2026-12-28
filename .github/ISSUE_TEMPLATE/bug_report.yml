@@ -1,0 +1,59 @@
+name: 🐞 Bug report / Reportar un error
+description: Something doesn't work as expected / Algo no funciona como debería
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! / ¡Gracias por reportar! You can write in English or Spanish.
+  - type: input
+    id: mod_version
+    attributes:
+      label: Tortiland version / Versión de Tortiland
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: forge_version
+    attributes:
+      label: Forge version / Versión de Forge
+      placeholder: "47.4.10"
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where does it happen? / ¿Dónde ocurre?
+      options:
+        - Singleplayer / Un jugador
+        - Multiplayer server / Servidor
+        - Both / Ambos
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened? / ¿Qué pasó?
+      description: What did you expect and what happened instead? / ¿Qué esperabas y qué pasó?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / Pasos para reproducirlo
+      placeholder: |
+        1. Place the griddle and light it
+        2. Put a raw tortilla on top
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Crash report or log / Crash report o log
+      description: Upload latest.log or the crash report to https://mclo.gs and paste the link here. / Sube el latest.log o el crash report a https://mclo.gs y pega el enlace.
+  - type: textarea
+    id: mods
+    attributes:
+      label: Other mods / Otros mods
+      description: Modpack name or list of other mods installed. / Nombre del modpack o lista de mods.
