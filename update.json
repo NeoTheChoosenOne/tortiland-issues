@@ -1,0 +1,11 @@
+{
+  "homepage": "https://www.curseforge.com/minecraft/mc-mods/tortiland",
+  "promos": {
+    "1.20.1-latest": "1.0.1",
+    "1.20.1-recommended": "1.0.1"
+  },
+  "1.20.1": {
+    "1.0.1": "Potato Tortilla: Speed II -> Speed I",
+    "1.0.0": "First public beta: griddle, potato and pork chop tortillas, knife, 16 slices with effects, burnt tortilla"
+  }
+}
